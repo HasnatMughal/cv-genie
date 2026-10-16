@@ -30,7 +30,7 @@ export default function Signup(){
         }
     }
     if(session){
-        router.push('/')
+        router.push('/home')
     }
 
     return(

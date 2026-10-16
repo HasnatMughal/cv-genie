@@ -51,7 +51,7 @@ function Navbar() {
     
 
     const navItems = [
-        { name: "Home", link: "/", icon: FiHome, comingSoon: false },
+        { name: "Home", link: "/home", icon: FiHome, comingSoon: false },
         { name: "Dashboard", link: "/dashboard", icon: FiGrid, available:  true  },
         { name: "Cover Letter", link:  "/CoverLetter" , icon: FiFileText, available: true },
         { name: "Resume Analyzer", link: (userPlan === "paid" || userPlan === "lifetime") ? "/ResumeAnalysis" : '/UpgradeToPro', icon: FiSearch, available: userPlan === "paid" || userPlan === "lifetime" ? true : false },
@@ -63,7 +63,7 @@ function Navbar() {
         { name: "Redeem Code", link: "/redeem", icon: FiGift, available: true },
     ]
 
-    if(pathname === "/login" || pathname === '/signup'){
+    if(pathname === "/login" || pathname === '/signup' || pathname==='/'){
         return null
     }
 

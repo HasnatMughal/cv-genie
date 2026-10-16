@@ -17,7 +17,7 @@ export default function Login(){
         setError('')
         try {
             if(session){
-                router.push('/')
+                router.push('/home')
             } 
            const result = await signIn("credentials", {
                 email,
@@ -29,14 +29,14 @@ export default function Login(){
                 setError("Invalid credentials")
             }
 
-            router.push('/')
+            router.push('/home')
             router.refresh()
         } catch (error) {
             
         }
     }
     if(session){
-        router.push('/')
+        router.push('/home')
     } else if(!session){
          return( 
    <div className=" flex items-center bg-gray-500 min-h-screen justify-center w-full">

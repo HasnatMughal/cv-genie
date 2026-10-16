@@ -35,7 +35,7 @@ export default function Feature(){
     useEffect(() => {
         fetchData()
     },[feature])
-console.log(featureLabels[feature])
+
     return(
         <>
         <div className="min-h-screen  w-full flex flex-col items-center">
