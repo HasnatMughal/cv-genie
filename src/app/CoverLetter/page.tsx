@@ -29,7 +29,7 @@ export default function CoverLetter(){
             console.log(data.content)
             setCoverLetter(data.content)
         } catch (error) {
-            
+          console.log(error)  
         }
     }
     const { data: session, status } = useSession()
