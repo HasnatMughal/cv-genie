@@ -70,9 +70,9 @@ function Navbar() {
     return (
         <>
            
-            <div className='md:hidden flex items-center justify-between p-4 border-b'>
+            <div className='md:hidden flex items-center justify-between p-4 border-b  '>
                 <Logo />
-                {/* <h1 className='text-2xl font-bold'>CV Genie</h1> */}
+                
                 <button onClick={() => setIsOpen(true)} aria-label="Open menu">
                     <FiMenu size={26} />
                 </button>
@@ -103,7 +103,7 @@ function Navbar() {
                     </button>
                 </div>
 
-                <ul className='flex static flex-col gap-2'>
+                <ul className='flex static  flex-col gap-2'>
                     {navItems.map((item, index) => (
                         <li key={index} onClick={() => setIsOpen(false)}>
                             <NavItem

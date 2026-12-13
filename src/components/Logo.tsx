@@ -2,7 +2,7 @@ import React from "react";
 
 function Logo() {
   return (
-    <div className="relative h-12 w-44 mt-5 overflow-hidden">
+    <div className="relative bg-transparent h-12 w-44 mt-5 overflow-hidden">
       <img
         src="/cv-logo.png"
         alt="CV Genie logo"
